@@ -1,6 +1,12 @@
 packages:
   - "packages/*"
   - "apps/*"
+# pnpm 11 reads allowBuilds; pnpm 10 reads the two *BuiltDependencies lists.
+# Keep them in sync so the repo installs under either version.
 allowBuilds:
   cbor-extract: false
   esbuild: true
+onlyBuiltDependencies:
+  - esbuild
+ignoredBuiltDependencies:
+  - cbor-extract
