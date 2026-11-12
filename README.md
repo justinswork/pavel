@@ -53,7 +53,7 @@ See the [middleware README](packages/middleware/README.md) for the full setup, o
 
 ## Run it locally
 
-PAVEL uses [pnpm](https://pnpm.io) workspaces. With Node.js 24 (if you don't have pnpm, run `corepack enable` first):
+PAVEL uses [pnpm](https://pnpm.io) workspaces. With Node.js 22 or later (if you don't have pnpm, run `corepack enable` first):
 
 ```bash
 pnpm install

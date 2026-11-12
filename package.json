@@ -7,5 +7,8 @@
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
     "dev": "pnpm --filter @justinswork/pavel-client build && pnpm --filter pavel-demo dev"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

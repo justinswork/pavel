@@ -15,7 +15,7 @@ npm install @justinswork/pavel express express-session
 
 > PAVEL is not yet published to npm. Until it is, use the packages from this repository (see the [main README](../../README.md#run-it-locally)).
 
-Tested on Node.js 24.
+Tested on Node.js 22 and 24.
 
 ## Quick start
 
